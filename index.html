@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>زهرا ربیعی — مدیر محصول</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green: #1f8f45;
+      --green-deep: #0c3a28;
+      --green-ink: #083024;
+      --gold: #f0c14a;
+      --gold-deep: #d4a017;
+      --turquoise: #2ec4b6;
+      --turquoise-deep: #14998d;
+      --cream: #f6f1e4;
+      --paper: #fffdf8;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+    body {
+      font-family: Vazirmatn, Tahoma, sans-serif;
+      color: var(--green-ink);
+      background:
+        radial-gradient(circle at 12% 18%, rgba(46, 196, 182, 0.28), transparent 32%),
+        radial-gradient(circle at 88% 8%, rgba(240, 193, 74, 0.34), transparent 28%),
+        radial-gradient(circle at 80% 86%, rgba(31, 143, 69, 0.22), transparent 34%),
+        linear-gradient(160deg, #f8f4e8 0%, #e7f6f2 48%, #f3efe2 100%);
+    }
+
+    .page {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+    }
+
+    .card {
+      width: min(720px, 100%);
+      background: var(--paper);
+      border-radius: 28px;
+      padding: 48px 44px 40px;
+      position: relative;
+      overflow: hidden;
+      box-shadow:
+        0 24px 60px rgba(12, 58, 40, 0.12),
+        0 0 0 1px rgba(31, 143, 69, 0.08);
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 10px;
+      background: linear-gradient(180deg, var(--green) 0%, var(--turquoise) 52%, var(--gold) 100%);
+    }
+
+    .mark {
+      width: 72px;
+      height: 72px;
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--turquoise-deep);
+      font-weight: 700;
+      letter-spacing: 0;
+      font-size: 0.95rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.4rem, 6vw, 3.4rem);
+      line-height: 1.15;
+      font-weight: 800;
+      color: var(--green-deep);
+    }
+
+    .role {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 18px 0 0;
+      padding: 6px 14px 6px 12px;
+      border-radius: 999px;
+      background: rgba(31, 143, 69, 0.1);
+      color: var(--green);
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .role span {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 0 4px rgba(240, 193, 74, 0.28);
+    }
+
+    .intro {
+      margin: 28px 0 0;
+      max-width: 34rem;
+      font-size: 1.2rem;
+      line-height: 2;
+      font-weight: 500;
+      color: #245246;
+    }
+
+    .intro p {
+      margin: 0;
+    }
+
+    .intro p + p {
+      margin-top: 4px;
+    }
+
+    .actions {
+      margin-top: 36px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .contact {
+      appearance: none;
+      border: 0;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(135deg, var(--green) 0%, #178a62 55%, var(--turquoise-deep) 100%);
+      color: white;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 14px 22px;
+      border-radius: 999px;
+      box-shadow: 0 12px 24px rgba(20, 153, 141, 0.28);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .contact:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 28px rgba(20, 153, 141, 0.34);
+    }
+
+    .contact:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .mail {
+      color: #3d6b5c;
+      font-size: 0.95rem;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .ornament {
+      position: absolute;
+      left: -30px;
+      bottom: -40px;
+      width: 180px;
+      height: 180px;
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+    @media (max-width: 640px) {
+      .card {
+        padding: 36px 24px 32px;
+        border-radius: 22px;
+      }
+
+      .intro {
+        font-size: 1.05rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="card">
+      <svg class="mark" viewBox="0 0 72 72" aria-hidden="true">
+        <circle cx="36" cy="36" r="34" fill="#0c3a28"/>
+        <circle cx="36" cy="36" r="24" fill="none" stroke="#f0c14a" stroke-width="2"/>
+        <circle cx="36" cy="36" r="16" fill="none" stroke="#2ec4b6" stroke-width="2"/>
+        <path d="M36 10 L39 28 L36 26 L33 28 Z M36 62 L33 44 L36 46 L39 44 Z M10 36 L28 33 L26 36 L28 39 Z M62 36 L44 39 L46 36 L44 33 Z" fill="#1f8f45"/>
+        <circle cx="36" cy="36" r="6" fill="#f0c14a"/>
+      </svg>
+
+      <p class="eyebrow">صفحهٔ شخصی</p>
+      <h1>زهرا ربیعی</h1>
+      <p class="role"><span></span>مدیر محصول</p>
+
+      <div class="intro">
+        <p>بین نیاز کاربر، کسب‌وکار و تیم محصول پل می‌زنم.</p>
+        <p>مسئله را ساده می‌کنم تا محصولی ساخته شود که واقعاً استفاده شود.</p>
+      </div>
+
+      <div class="actions">
+        <a class="contact" href="mailto:rabiei.zahra@tara360.ir">تماس با من</a>
+        <span class="mail">rabiei.zahra@tara360.ir</span>
+      </div>
+
+      <svg class="ornament" viewBox="0 0 180 180" aria-hidden="true">
+        <g fill="none" stroke-width="1.4">
+          <circle cx="90" cy="90" r="70" stroke="#2ec4b6" opacity="0.55"/>
+          <circle cx="90" cy="90" r="50" stroke="#1f8f45" opacity="0.4"/>
+          <circle cx="90" cy="90" r="30" stroke="#f0c14a" opacity="0.8"/>
+        </g>
+      </svg>
+    </article>
+  </main>
+</body>
+</html>
